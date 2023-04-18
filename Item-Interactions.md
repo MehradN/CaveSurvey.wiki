@@ -1,6 +1,6 @@
 ## Item Interactions
 
-### Contents:
+### Table of contents
 
 - [Obtaining an empty cave map](#obtaining-an-empty-cave-map)
 - [Using cave maps](#using-cave-maps)
