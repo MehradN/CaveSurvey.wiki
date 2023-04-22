@@ -69,7 +69,7 @@ Cave maps have 3 properties:
 
 3. **Sight:** This property is exclusive to cave maps. It has 3 levels (0 to 2) that dictate the update radius of the map. A cave map starts with a sight level of 0.
 
-    Unlike the previous properties, this property tied the item instead of the map id, so there can be 2 cave maps that are clones of each other but have different sight levels.
+    Unlike the previous properties, this property is tied to the item instead of the map id, so there can be 2 cave maps that are clones of each other but have different sight levels.
 
     | Level | Update radius (blocks) |
     |:-----:|:----------------------:|
