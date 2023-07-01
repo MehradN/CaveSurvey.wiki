@@ -18,21 +18,6 @@ There are 3 ways you can obtain an empty cave map:
 
     ![Crafting recipe of empty cave map](https://raw.githubusercontent.com/MehradN/CaveSurvey/master/screenshots/Crafting.png)
 
-- **Trading:** You can trade 2 echo shards for 3 empty cave maps with a master cartographer villager.
-
-    ![A villager trading 2 echo shards and 36 emeralds for 3 empty cave maps.](https://raw.githubusercontent.com/MehradN/CaveSurvey/master/screenshots/Trading.png)
-
-    | Trade info:           |                   |
-    |-----------------------|-------------------|
-    | Profession            | Cartographer      |
-    | Level                 | Master            |
-    | Items wanted          | Echo Shard x2     |
-    | Emeralds wanted       | 36                |
-    | Items given           | Empty Cave Map x3 |
-    | Trades until disabled | 3                 |
-    | XP to villager        | 30                |
-    | Price Multiplier      | 0.05              |
-
 ### Using cave maps
 
 You can create a cave map by right-clicking an empty cave map in the cave that you want to map.
