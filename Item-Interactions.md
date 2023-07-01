@@ -32,7 +32,7 @@ Other interactions (banners, item frames, etc.) are identical to vanilla maps.
 
 ### Cloning a cave map 
 
-You can clone a map with vanilla empty maps or empty cave maps on a crafting or cartography table. It's similar to [cloning vanilla maps](https://minecraft.fandom.com/wiki/Map#Cloning).
+You can clone a map with empty vanilla maps on a crafting or cartography table. It's similar to [cloning vanilla maps](https://minecraft.fandom.com/wiki/Map#Cloning).
 
 ![Cloning a map on a crafting or cartography table](https://raw.githubusercontent.com/MehradN/CaveSurvey/master/screenshots/Cloning.png)
 
