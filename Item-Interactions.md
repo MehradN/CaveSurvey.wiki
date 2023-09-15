@@ -26,7 +26,7 @@ Cave maps don't update automatically. You must right-click them to update the ma
 
 Cave maps update using a 3D path-finding algorithm that searches for reachable air blocks. Therefore, cave maps are accurate even on slopes and complicated cave systems. However, this may cause cave maps to feel unreliable when the update radius of the map gets larger. So keep that in mind when [upgrading your maps](#upgrading-a-cave-map).
 
-A pixel on the map gets updated if there's a reachable air block in the corresponding area. Therefore you can overlay maps of different height levels on top of each other.
+A pixel on the map gets updated only if there's a reachable air block in the corresponding area. Therefore you can overlay maps of different height levels on top of each other.
 
 Other interactions (banners, item frames, etc.) are identical to vanilla maps.
 
