@@ -9,7 +9,7 @@
 
 ### Obtaining an empty cave map
 
-There are 3 ways you can obtain an empty cave map:
+There are two ways you can obtain an empty cave map:
 - **Looting:** You can find empty cave maps in ancient city treasure chests. Each treasure chest has a 46.1% chance of containing a single empty cave map.
 
     ![An ancient city treasure chest containing an empty cave map](https://raw.githubusercontent.com/MehradN/CaveSurvey/master/screenshots/Looting.png)
